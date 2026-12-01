@@ -1,0 +1,608 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <title>Aissa Djema Airbus Interview - ai.dj@pm.me</title>
+    
+    <meta name="description" content="Aissa Djema Airbus Interview" />
+    <meta name="author" content="Aissa Djema" />
+    <!--        
+        Impress.js doesn't depend on any external stylesheets. It adds all of the styles it needs for the
+        presentation to work. 
+        
+        However, some of the `extras/` modules do come with their own CSS, and we load
+        them here. You can read about each extras module separately in their directory.
+    -->
+    <link rel="stylesheet" href="./extras/highlight/styles/github.css">
+    <link rel="stylesheet" href="./extras/mermaid/mermaid.forest.css">
+
+    <!-- This file contains common styles for example presentations. -->
+    <link href="./css/impress-common.css" rel="stylesheet" />
+    <!--
+        This file contains styles specific for this example presentation. 
+    -->
+    <link href="./css/classic-slides.css" rel="stylesheet" />
+    	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.css">
+	<script type="importmap">
+		{"imports": {"leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.5/dist/leaflet.js"}}
+	</script>
+    
+</head>
+
+<body class="impress-not-supported">
+<div class="fallback-message">
+    <p>Your browser <b>doesn't support the features required</b> by impress.js, so you are presented with a simplified version of this presentation.</p>
+    <p>For the best experience please use the latest <b>Chrome</b>, <b>Safari</b> or <b>Firefox</b> browser.</p>
+</div>
+
+<div id="impress"
+    data-transition-duration="1000"
+    data-width="1920"
+    data-height="1080"
+    data-max-scale="3"
+    data-min-scale="0"
+    data-perspective="1000"
+    data-autoplay="0"
+    >
+
+    <div class="step slide title" data-x="-2200" data-y="-3000">
+        <div class="row">
+            <div class="column">
+                <h2>Interview Presentation</h2>
+                <div class="subtitle">
+                <h3> Test and Analytics Engineer<br/>Landing Gear</h3>
+                </div>            
+                <h3>Aissa Djema</h3>
+                <h4>02 December 2026</h4>
+            </div>
+            <div class="column">
+                <img src="./images/Landing_Gear_a350_1000.jpg" alt="a350 1000 Landing Gear" class="right"/>
+            </div>
+        </div>
+        <div class="notes">
+
+        </div>
+    </div>
+
+    <div id="toc" class="step slide" data-rel-x="2200" data-rel-y="0">
+        <h1>Table of Contents</h1>
+        <div class="row">
+            <div class="column">
+        <ul>
+            <li><a href="#step-1">Academic Background</a></li>
+            <li><a href="#step-2">Professional Career</a></li>
+            <li><a href="#step-3">Proudest Achievement</a></li>
+            <li><a href="#step-4">Strength and Area for Development</a></li>
+            <li><a href="#step-5">Aspirations with Airbus</a></li>
+            <li><a href="#step-6">Life Outside Work Interest</a></li>
+        </ul>
+        </div>
+        <div class="column">
+         <img src="./images/a350_cockpit.jpg" alt="a350 1000 Landing Gear" class=""/>
+        </div>
+        </div>
+        <div class="notes">
+        </div>
+    </div>
+
+    <div class="step slide">
+        <h2>Academic Background</h2>
+        <div id="map" style="height: 700px">
+        <script type="module">
+            import {LeafletMap, TileLayer, Marker, Icon} from 'leaflet';
+            const map = new LeafletMap('map').setView([50.0, 6.784], 6);
+            new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                maxZoom: 19,
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+                refererPolicy: 'strict-origin-when-cross-origin'
+            }).addTo(map);
+
+            const house = new Icon({
+                iconUrl: 'images/house.png',
+                shadowUrl: '',
+                iconSize:     [25, 25], // size of the icon
+                shadowSize:   [50, 64], // size of the shadow
+                iconAnchor:   [0, 0], // point of the icon which will correspond to marker's location
+                shadowAnchor: [4, 62],  // the same for the shadow
+                popupAnchor:  [10, 10]// point from which the popup should open relative to the iconAnchor
+            });
+
+            const airbus = new Icon({
+                iconUrl: 'images/Airbus_Logo_2017.svg',
+                shadowUrl: '',
+                iconSize:     [50, 50], // size of the icon
+                shadowSize:   [50, 64], // size of the shadow
+                iconAnchor:   [0, 0], // point of the icon which will correspond to marker's location
+                shadowAnchor: [4, 62],  // the same for the shadow
+                popupAnchor:  [0, -0] // point from which the popup should open relative to the iconAnchor
+            });
+
+            const engineering = new Icon({
+                iconUrl: 'images/Engineering_School.png',
+                shadowUrl: '',
+                iconSize:     [35, 35], // size of the icon
+                shadowSize:   [50, 64], // size of the shadow
+                iconAnchor:   [0, 0], // point of the icon which will correspond to marker's location
+                shadowAnchor: [4, 62],  // the same for the shadow
+                popupAnchor:  [0, -0] // point from which the popup should open relative to the iconAnchor
+            });
+
+            const university = new Icon({
+                iconUrl: 'images/University_Icon.png',
+                shadowUrl: '',
+                iconSize:     [35, 35], // size of the icon
+                shadowSize:   [50, 64], // size of the shadow
+                iconAnchor:   [0, 0], // point of the icon which will correspond to marker's location
+                shadowAnchor: [4, 62],  // the same for the shadow
+                popupAnchor:  [0, -0] // point from which the popup should open relative to the iconAnchor
+            });
+
+            const hometown = new Icon({
+                iconUrl: 'images/hometown.jpg',
+                shadowUrl: '',
+                iconSize:     [50, 50], // size of the icon
+                shadowSize:   [50, 64], // size of the shadow
+                iconAnchor:   [0, 0], // point of the icon which will correspond to marker's location
+                shadowAnchor: [4, 62],  // the same for the shadow
+                popupAnchor:  [0, -0] // point from which the popup should open relative to the iconAnchor
+            });
+
+            const company = new Icon({
+                iconUrl: 'images/company.jpg',
+                shadowUrl: '',
+                iconSize:     [50, 50], // size of the icon
+                shadowSize:   [50, 64], // size of the shadow
+                iconAnchor:   [0, 0], // point of the icon which will correspond to marker's location
+                shadowAnchor: [4, 62],  // the same for the shadow
+                popupAnchor:  [0, -0] // point from which the popup should open relative to the iconAnchor
+            });
+
+            const marker0 = new Marker([50.702, 3.176], {icon:house}).addTo(map); // origin
+            const marker1 = new Marker([45.758, 3.113], {icon:engineering}).addTo(map); // sigma
+            const marker2 = new Marker([51.532, -0.472], {icon:university}).addTo(map); // brunel 
+            const marker3 = new Marker([52.467, -1.742], {icon:house}).addTo(map); // home
+            const marker4 = new Marker([53.723, 9.756], {icon:company} ).addTo(map); // witt und sohn
+            const marker5 = new Marker([53.465, -2.232], {icon:university}).addTo(map); // manchester uni
+            const marker6 = new Marker([51.50990190291471, -2.574954628341937], {icon:airbus}).addTo(map); // airbus
+
+
+
+            marker0.bindPopup(`
+                <div>
+                    <h2>Roubaix - France</h2>
+                    <img src="images/rbx.jpg"
+                        alt="Roubaix"
+                        style="width:500px; max-width:100%; height:auto;">
+                </div>
+            `, {autoClose:false});
+            marker1.bindPopup(`
+                <div>
+                    <h2>Sigma - Clermont Ferrand</h2>
+                    <img src="images/Sigma.png"
+                        alt="Sigma Clermont Ferrand"
+                        style="width:500px; max-width:100%; height:auto;">
+                </div>
+            `, {autoClose:false});
+            marker2.bindPopup(`
+                <div>
+                    <h2>Brunel University - UK</h2>
+                    <img src="images/Brunel-University.jpg"
+                        alt="Brunel University"
+                        style="width:500px; max-width:100%; height:auto;">
+                </div>
+            `, {autoClose:false});
+
+            marker3.bindPopup(`
+                <div>
+                    <h2>Marston Green</h2>
+                    <img src="images/Marston_Green.png"
+                        alt="Marston Green"
+                        style="width:500px; max-width:100%; height:auto;">
+                </div>
+            `, {autoClose:false});
+
+            marker4.bindPopup(`
+                <div>
+                    <h2>Witt und Sohn</h2>
+                    <img src="images/Witt_und_Sohn.jpg"
+                        alt="Brunel University"
+                        style="width:500px; max-width:100%; height:auto;">
+                </div>
+            `, {autoClose:false});
+
+            marker5.bindPopup(`
+                <div>
+                    <h2>Manchester Metropolitan University</h2>
+                    <img src="images/mmu.png"
+                        alt="Manchester Metropolitan University"
+                        style="width:500px; max-width:100%; height:auto;">
+                </div>
+            `, {autoClose:false});
+
+            marker6.bindPopup(`
+                <div>
+                    <h2>Airbus Filton</h2>
+                    <img src="images/Airbus_Logo_2017.svg"
+                        alt="Airbus Filton"
+                        style="width:200px; max-width:100%; height:auto;">
+                </div>
+            `);
+
+            const markers = [];
+
+            map.eachLayer((marker) => {
+                if (marker instanceof Marker) {
+                    marker.on('pointerover', function (e) {
+                    this.openPopup();
+                    map.flyTo(e.latlng, 8);
+                });
+
+                //     marker.on('pointerout', function (e) {
+                //     this.closePopup();
+                //     map.flyTo(e.latlng, 6);
+                // });
+                }
+            });           
+        </script>
+        </div>
+
+        <div class="notes">
+            <p>I moved in the UK 20 years ago while studying 
+                a MSc in Automotive Engineering at Brunel University.
+                I am married.
+            </p>
+        </div>
+    </div>
+
+    <div class="step slide">
+        <h2>Professional Career</h2>
+          <svg id="chart" viewBox="0 0 1004 290" role="img" aria-label="Timeline of education and roles from 2002 to 2026"></svg>
+        <div id="detail" class="mut">Hover over or tap a bar for the details.</div>
+
+        <div class="notes">I have worked for various employers first one being delphi diesel system where I worked as development engineer and system engineer on high pressure fuel injection systems.
+            I also worked for Ford Motor Company as an ongoing product development engineer for fuel injection system. I eventually worked at AVL in various role as a engine calibration engineer,
+            HiL integration and operation and battery technical specialist.
+        </div>
+    </div>
+
+    <div class="step slide" data-rel-position="relative" data-rel-x="2200" data-rel-y="600" data-rel-rotate-z="30">
+        <h2>My proudest achievement was building a system to manage data and documentation.</h2>
+        <img src="images/HiL.png" alt="a380" style="width:auto; float:right;"/>
+        <blockquote>
+        <ul>
+            <li class="substep"><u>Situation:</u> During our testing, results, setup details and analysis were spread across files and people, so it was hard to find the right data, repeat a test, or check what setup produced a result.</li>
+             <li class="substep"><u>Task: </u>Develop a content management system.</li> 
+            <li class="substep"><u>Action:</u>I customised a Drupal CMS to act as a test database. I designed content types for each test, with fields for setup, instrumentation, test files, results and analysis, so everything was linked to its test and searchable.</li></li>
+            <li class="substep"><u>Result:</u> A web based tool to manage test data and documentation, searchable, permission management and interactive.</li>
+            <li class="substep"><u>Reflection:</u>It taught me that good engineering doesn't stop at the test itself.</li>
+        </ul>
+        <p class="left bottom"></p>
+        </blockquote>
+
+        <div class="notes">
+            My proudest achievement was building a system to manage our test data. [Situation: during our testing, results, setup details and analysis were spread across files and people, so it was hard to find the right data, repeat a test, or check what setup produced a result.]
+            I customized a Drupal CMS to act as a test database. I designed content types for each test, with fields for setup, instrumentation, test files, results and analysis, so everything was linked to its test and searchable. [I also added: user roles / review steps / version control / templates for reports, if true.]
+            The result was [measurable outcome: e.g. time saved finding data, fewer errors, used by X people, adopted by the team, used in reports or audits]. What I'm proudest of is that [it made results traceable and repeatable, and other people actually used it every day].
+            It taught me that good engineering doesn't stop at the test itself. Data you can't trace or trust is not much use, which is the mindset I'd bring to testing and analytics at Airbus."
+        </div>
+    </div>
+
+    <div class="step slide">
+        <h2>Strength and Area for Development</h2>
+           <div class="row">
+            <div class="column">
+               <em>Strengths</em>
+                <ul class="substep">
+                    <li>Creative and innovative</li>
+                    <li>Resourceful</li>
+                    <li>Collaborative</li>
+                </ul>
+            </div>
+            <div class="column">
+                <em>Weaknesses</em>
+                <ul class="substep">
+                    <li>Always looking to do things more efficiently. There is always room for improvement.</li>
+                    <li>Delegating. I try to solve a problem alone first.</li>
+                </ul>
+            </div>
+        </div>
+        <div class="notes">
+        </div>
+    </div>
+
+    <div id="Aspirations" class="step slide">
+        <h1>Aspirations with Airbus</h1>        
+        <p class="fade-in fade-out">Become an expert to help the company stay at the forefront</p>
+        <p class="fade-in fade-out" style="transition-delay: 2s">Deepen my understanding of aircraft systems to become an expert</p>
+        <p class="fade-in fade-out" style="transition-delay: 4s">Share , mentor to benefit the team</p>
+        
+        <div class="notes">
+        </div>
+    </div>
+
+    <div id="Life" class="step slide title" data-rel-to="Aspirations">
+        <h2>Life Outside Work Interest</h2>
+        <p>I aim to continously learn to stay up to date using online platforms such as <a href="https://edx.org" target="_blank">edx.org</a></p>
+        <p class="fly-in fly-out" style="transition-delay: 1s">Follow aircraft investigation or youtube channels such as "<a href="https://youtube.com/@theefficientengineer" target="_blank">The efficient Engineer"</a></p>
+        <p class="fly-in fly-out" style="transition-delay: 2s">home renovation, cnc machining, maintaining personal vehicles</p>
+        <p class="fly-in fly-out" style="transition-delay: 3s">Trial flights on PA 28, Cessna 152</p>
+        <div class="row fly-in fly-out" style="transition-delay: 3s" style="margin:0">
+            <img src="./images/cessna_152.jpg" alt="cessna" >
+            <img src="./images/PA28.jpg" alt="piper" >
+        </div>
+        <div class="notes">
+        </div>
+    </div>
+
+        <div id="Gear" class="step slide" data-x="4400" data-y="1200" data-rotate="720" data-transition-duration="2000">
+        <h1>More info</h1>
+         <h2 style="margin-bottom:12px"></h2>
+         <div class="row">
+            <div id="gearwrap" class="column">
+             <canvas id="gearcv" role="img" aria-label="Animated 3D model of a main landing gear retracting and extending"></canvas>
+            </div>
+                    <div class="gearbar">
+            <span id="gearstate">Gear down and locked</span>
+            <span class="mut small"></span>
+            <button id="gearpause" type="button">Pause</button>
+           </div>
+            <div class="column">
+                <form class="email-form" id="emailForm">
+                    <div class="email-form__group">
+                    <label class="email-form__label" for="senderName">Your Name</label>
+                    <input
+                        class="email-form__input"
+                        id="senderName"
+                        name="name"
+                        type="text"
+                        placeholder="Your Name"
+                        required
+                    />
+                    </div>
+
+                    <div class="email-form__group">
+                    <label class="email-form__label" for="emailSubject">Subject</label>
+                    <input
+                        class="email-form__input"
+                        id="emailSubject"
+                        name="subject"
+                        type="text"
+                        placeholder="Enquiry"
+                        required
+                    />
+                    </div>
+
+                    <div class="email-form__group">
+                    <label class="email-form__label" for="emailMessage">Message</label>
+                    <textarea
+                        class="email-form__textarea"
+                        id="emailMessage"
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message..."
+                        required
+                    ></textarea>
+                    </div>
+
+                    <button class="email-form__submit" type="submit">Compose Email</button>
+                </form>
+            </div>
+            <script>
+                const recipient = "ai.dj@pm.me";
+                const emailForm = document.querySelector(".email-form");
+                
+                emailForm.addEventListener("submit", function (e) {
+                    e.preventDefault();
+                    
+                    const name = emailForm.querySelector('[name="name"]').value.trim();
+                    const subject = emailForm.querySelector('[name="subject"]').value.trim();
+                    const message = emailForm.querySelector('[name="message"]').value.trim();
+                    
+                    const formattedBody = `${message}\r\n\r\n— ${name}`;
+                    
+                    const mailtoUrl =
+                    `mailto:${encodeURIComponent(recipient)}` +
+                    `?subject=${encodeURIComponent(subject)}` +
+                    `&body=${encodeURIComponent(formattedBody)}`;
+                    
+                    window.location.href = mailtoUrl;
+                });
+                </script>
+
+        </div>
+
+        <div class="notes">
+        </div>
+    </div>
+
+    <div id="Overview" class="step" data-x="4500" data-y="1500" data-scale="10" style="pointer-events: none;">
+    </div>
+</div>
+
+<div id="impress-toolbar"></div>
+
+<div class="impress-progressbar"><div></div></div>
+<div class="impress-progress"></div>
+
+<!-- <div id="impress-help"></div> -->
+
+<!-- Extra modules
+     Load highlight.js, mermaid.js, markdown.js and MathJax.js from extras.
+     If you're curious about details, these are initialized in src/plugins/extras/extras.js -->
+<script type="text/javascript" src="./extras/highlight/highlight.pack.js"></script>
+<script type="text/javascript" src="./extras/mermaid/mermaid.min.js"></script>
+<script type="text/javascript" src="./extras/markdown/markdown.js"></script>
+<script type="text/javascript" src="./extras/mathjax/MathJax.js?config=TeX-AMS_CHTML"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<!--
+    To make all described above really work, you need to include impress.js in the page.
+    You also need to call a `impress().init()` function to initialize impress.js presentation.
+    And you should do it in the end of your document. 
+-->
+<script type="text/javascript" src="./js/impress.js"></script>
+<script>impress().init();</script>
+<script>
+(function(){
+  var step=document.getElementById("Gear"),wrap=document.getElementById("gearwrap"),cvs=document.getElementById("gearcv"),
+      stat=document.getElementById("gearstate"),btn=document.getElementById("gearpause");
+  if(typeof THREE==="undefined"){stat.textContent="The three.js library did not load.";return}
+  var renderer;
+  try{renderer=new THREE.WebGLRenderer({canvas:cvs,antialias:true,alpha:true})}
+  catch(err){stat.textContent="WebGL is not available in this browser.";return}
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio||1,2));
+  var scene=new THREE.Scene(),camera=new THREE.PerspectiveCamera(32,2.9,.1,100);
+  camera.position.set(0,0,8.6);
+  scene.add(new THREE.AmbientLight(0xffffff,.6));
+  var key=new THREE.DirectionalLight(0xffffff,.9);key.position.set(3,4,5);scene.add(key);
+  var fill=new THREE.DirectionalLight(0x9db8ff,.4);fill.position.set(-4,-2,-3);scene.add(fill);
+  function css(n,f){var v=getComputedStyle(document.documentElement).getPropertyValue(n).trim();return new THREE.Color(v||f)}
+  function mat(c,m,r){return new THREE.MeshStandardMaterial({color:c,metalness:m,roughness:r})}
+  function mesh(g,m,x,y,z){var o=new THREE.Mesh(g,m);o.position.set(x||0,y||0,z||0);return o}
+  var steel=mat(0x8ea1b8,.45,.45),chrome=mat(0xe8eef5,.7,.25),tire=mat(0x2f3744,0,.9),rim=mat(0xc5d0dc,.6,.35),
+      lug=mat(0x56667a,.5,.5),amber=mat(css("--amber","#f2b84b"),.3,.5);
+  var pivot=new THREE.Group(),world=new THREE.Group(),gear=new THREE.Group(),lower=new THREE.Group();
+  pivot.rotation.set(.12,-.6,0);world.position.set(-1.2,1.1,0);
+  scene.add(pivot);pivot.add(world);world.add(gear);gear.add(lower);
+
+  /* wing underside and the posts that carry the trunnion */
+  var slab=mesh(new THREE.BoxGeometry(5,.1,1.8),new THREE.MeshStandardMaterial({color:0x8ea1b8,transparent:true,opacity:.28,depthWrite:false,roughness:.6}),1.3,.95,0);
+  slab.add(new THREE.LineSegments(new THREE.EdgesGeometry(slab.geometry),new THREE.LineBasicMaterial({color:0x8ea1b8})));
+  world.add(slab);
+  world.add(mesh(new THREE.BoxGeometry(.15,.85,.15),steel,-.35,.55,0),mesh(new THREE.BoxGeometry(.15,.85,.15),steel,.35,.55,0));
+
+  /* strut: trunnion, outer barrel, sliding piston, axle */
+  gear.add(mesh(new THREE.BoxGeometry(1.1,.28,.55),steel,0,.1,0));
+  var pin=mesh(new THREE.CylinderGeometry(.12,.12,.9,24),chrome);pin.rotation.x=Math.PI/2;gear.add(pin);
+  gear.add(mesh(new THREE.CylinderGeometry(.17,.17,1.4,32),steel,0,-.8,0));
+  gear.add(mesh(new THREE.BoxGeometry(.14,.2,.16),steel,0,-.55,.2));
+  lower.add(mesh(new THREE.CylinderGeometry(.1,.1,1.3,24),chrome,0,-1.5,0));
+  lower.add(mesh(new THREE.BoxGeometry(.3,.2,.3),steel,0,-2.15,0));
+  var axle=mesh(new THREE.CylinderGeometry(.07,.07,1.7,16),chrome,0,-2.2,0);axle.rotation.z=Math.PI/2;lower.add(axle);
+
+  /* two wheels on the axle */
+  var wheels=[];
+  [-1,1].forEach(function(s){
+    var w=new THREE.Group();w.position.set(s*.46,-2.2,0);
+    var t=mesh(new THREE.TorusGeometry(.43,.19,20,48),tire);t.rotation.y=Math.PI/2;w.add(t);
+    var r=mesh(new THREE.CylinderGeometry(.36,.36,.3,32),rim);r.rotation.z=Math.PI/2;w.add(r);
+    var h=mesh(new THREE.CylinderGeometry(.12,.12,.36,20),steel);h.rotation.z=Math.PI/2;w.add(h);
+    for(var i=0;i<6;i++){
+      var a=i/6*Math.PI*2,l=mesh(new THREE.CylinderGeometry(.035,.035,.06,10),lug,s*.17,Math.cos(a)*.22,Math.sin(a)*.22);
+      l.rotation.z=Math.PI/2;w.add(l);
+    }
+    lower.add(w);wheels.push(w);
+  });
+
+  /* retraction actuator: telescopes between a fixed airframe lug and the strut */
+  var body=mesh(new THREE.CylinderGeometry(.07,.07,1,16),amber),rod=mesh(new THREE.CylinderGeometry(.035,.035,1,12),chrome);
+  world.add(body,rod,mesh(new THREE.BoxGeometry(.22,.18,.2),steel,1.25,.86,.22));
+  var A=new THREE.Vector3(1.25,.86,.22),B=new THREE.Vector3(),C=new THREE.Vector3(),E=new THREE.Vector3(),D=new THREE.Vector3(),Y=new THREE.Vector3(0,1,0);
+  function place(m,a,b){D.subVectors(b,a);var l=D.length();m.position.copy(a).addScaledVector(D,.5);m.scale.set(1,l,1);m.quaternion.setFromUnitVectors(Y,D.normalize())}
+
+  /* cycle: down, retract, up, extend */
+  var T=[2.4,3.2,2,3.2],TOT=10.8;
+  function ease(x){return x<.5?2*x*x:1-Math.pow(-2*x+2,2)/2}
+  function pose(t){
+    t%=TOT;
+    if(t<T[0])return[0,"Gear down and locked"];t-=T[0];
+    if(t<T[1])return[ease(t/T[1]),"Retracting"];t-=T[1];
+    if(t<T[2])return[1,"Gear up and locked"];t-=T[2];
+    return[1-ease(t/T[3]),"Extending"];
+  }
+  var time=0,lastState="";
+  function update(dt){
+    var q=pose(time),p=q[0];
+    gear.rotation.z=p*Math.PI/2;
+    lower.position.y=-.2*Math.min(1,p*8);
+    var om=7*(1-Math.min(1,p*1.5));
+    wheels.forEach(function(w){w.rotation.x+=om*dt});
+    B.set(0,-.55,.22).applyEuler(gear.rotation);
+    E.subVectors(B,A).normalize();
+    C.copy(A).addScaledVector(E,.8);place(body,A,C);
+    C.copy(A).addScaledVector(E,.7);place(rod,C,B);
+    if(q[1]!==lastState){lastState=q[1];stat.textContent=q[1]}
+  }
+
+  function resize(){var w=wrap.clientWidth,h=wrap.clientHeight;if(!w||!h)return;renderer.setSize(w,h,false);camera.aspect=w/h;camera.updateProjectionMatrix()}
+  resize();window.addEventListener("resize",resize);
+
+  var running=false,last=0,paused=!!(window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches);
+  btn.textContent=paused?"Play":"Pause";
+  function draw(){update(0);renderer.render(scene,camera)}
+  function frame(now){
+    if(!running)return;
+    requestAnimationFrame(frame);
+    var dt=Math.min((now-last)/1000,.05);last=now;
+    if(!paused)time+=dt;
+    update(paused?0:dt);renderer.render(scene,camera);
+  }
+  function start(){if(running)return;running=true;last=performance.now();requestAnimationFrame(frame)}
+  btn.addEventListener("click",function(){paused=!paused;btn.textContent=paused?"Play":"Pause";if(!running)draw()});
+
+  /* drag to rotate the model */
+  var drag=false,px=0,py=0;
+  cvs.addEventListener("pointerdown",function(e){drag=true;px=e.clientX;py=e.clientY;cvs.setPointerCapture(e.pointerId);cvs.style.cursor="grabbing"});
+  cvs.addEventListener("pointermove",function(e){
+    if(!drag)return;
+    pivot.rotation.y+=(e.clientX-px)*.008;
+    pivot.rotation.x=Math.max(-.7,Math.min(.7,pivot.rotation.x+(e.clientY-py)*.005));
+    px=e.clientX;py=e.clientY;
+    if(!running)renderer.render(scene,camera);
+  });
+  function release(){drag=false;cvs.style.cursor="grab"}
+  cvs.addEventListener("pointerup",release);cvs.addEventListener("pointercancel",release);
+  ["touchstart","touchmove","touchend"].forEach(function(n){cvs.addEventListener(n,function(e){e.stopPropagation()},{passive:true})});
+
+  /* animate only while this slide is showing */
+  document.addEventListener("impress:stepenter",function(e){if(e.target===step){resize();start()}});
+  document.addEventListener("impress:stepleave",function(e){if(e.target===step)running=false});
+  draw();
+  if(step.classList.contains("active"))start();
+})();
+</script>
+
+<script>
+    (function(){
+  var data=[
+    {row:0,s:2002,e:2006,l:"Dipl. Ingénieur",c:"var(--green)",d:"Diplôme Ingénieur, Clermont Auvergne University, France (2002–2006)"},
+    {row:0,s:2006,e:2008,l:"MSc",c:"var(--green)",d:"MSc Automotive and Motorsport, Brunel University (2006–2008)"},
+    {row:1,s:2008,e:2010,l:"Dev. Eng.",c:"var(--amber)",d:"Development Engineer, Delphi Diesel Systems UK (2008–2010)"},
+    {row:1,s:2012,e:2015,l:"Systems Eng.",c:"var(--amber)",d:"Systems Engineer, Delphi Diesel Systems UK (2012–2015)"},
+    {row:1,s:2010,e:2011,l:"",c:"var(--slate)",d:"Diesel Product Development, Ford Dagenham (2010–2011)"},
+    {row:1,s:2015,e:2018,l:"Senior Eng.",c:"var(--blue)",d:"Senior Engineer, Diesel Development and Calibration, AVL Powertrain UK (2015–2018)"},
+    {row:1,s:2018,e:2022,l:"HiL Engineer",c:"var(--blue)",d:"HiL Engineer, AVL Powertrain UK (2018–2022)"},
+    {row:1,s:2022,e:2026,l:"Battery Specialist",c:"var(--blue)",d:"Battery Technical Specialist, Future Technology, AVL Powertrain UK (2022–2026)"}
+  ];
+  var rows=["Education","Experience"], L=96, R=996, H=46, G=50;
+  var x=d3.scaleLinear().domain([2002,2026]).range([L,R]);
+  var svg=d3.select("#chart");
+  var detail=document.getElementById("detail");
+
+  svg.selectAll(".rowlab").data(rows).enter().append("text").attr("class","rowlab")
+    .attr("x",L-12).attr("y",function(d,i){return 12+i*G+H/2+5}).attr("text-anchor","end").text(function(d){return d});
+  svg.selectAll(".guide").data(rows).enter().append("line")
+    .attr("x1",L).attr("x2",R).attr("y1",function(d,i){return 12+i*G+H/2}).attr("y2",function(d,i){return 12+i*G+H/2})
+    .attr("stroke","var(--line)").attr("stroke-dasharray","3 4");
+  svg.append("g").attr("class","axis").attr("transform","translate(0,"+(12+4*G)+")")
+    .call(d3.axisBottom(x).tickValues(d3.range(2002,2027,2)).tickFormat(d3.format("d")));
+
+  function show(d){detail.textContent=d.d;detail.className=""}
+  var bars=svg.selectAll(".bar").data(data).enter().append("rect").attr("class","bar").attr("tabindex",0)
+    .attr("x",function(d){return x(d.s)}).attr("y",function(d){return 12+d.row*G})
+    .attr("width",0).attr("height",H).attr("rx",3).attr("fill",function(d){return d.c})
+    .attr("aria-label",function(d){return d.d})
+    .on("mouseenter",function(e,d){show(d)}).on("focus",function(e,d){show(d)}).on("click",function(e,d){show(d)});
+  var labs=svg.selectAll(".blab").data(data).enter().append("text").attr("class","blab")
+    .attr("x",function(d){return x(d.s)+9}).attr("y",function(d){return 12+d.row*G+H/2+5})
+    .attr("opacity",0).style("fill",function(d){return d.c==="var(--amber)"?"#212529":null}).text(function(d){return d.l});
+
+  function play(){
+    bars.attr("width",0).transition().delay(function(d){return (d.s-2002)*38}).duration(700)
+      .attr("width",function(d){return x(d.e)-x(d.s)-2});
+    labs.attr("opacity",0).transition().delay(function(d){return (d.s-2002)*38+450}).duration(400).attr("opacity",1);
+  }
+  play();})();
+</script>
+</body>
+</html>
