@@ -120,8 +120,8 @@ body {
 .slide h1, 
 .slide h2, 
 .slide h3 {
-    margin-bottom: 0.5em;
-    margin-top: 0.5em;
+    margin-bottom: 0.2em;
+    margin-top: 0.2em;
     text-align: center;
 }
 
@@ -453,3 +453,59 @@ svg{width:100%;height:auto;display:block}
   --blue:#0d6efd;--amber:#ffc107;--green:#198754;--slate:#6c757d;--on:#fff;
     color-scheme:light dark;
 }
+    .email-form {
+      font-family: system-ui, -apple-system, sans-serif;
+      max-width: 480px;
+      margin: 40px auto;
+      padding: 0 16px;
+    }
+
+    .email-form__group {
+      margin-bottom: 14px;
+    }
+
+    .email-form__label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #1a1a1a;
+    }
+
+    .email-form__input,
+    .email-form__textarea {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 10px 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    .email-form__input:focus,
+    .email-form__textarea:focus {
+      outline: none;
+      border-color: #111;
+    }
+
+    .email-form__textarea {
+      resize: vertical;
+    }
+
+    .email-form__submit {
+      width: 100%;
+      margin-top: 4px;
+      padding: 12px;
+      font-family: inherit;
+      font-size: 1rem;
+      font-weight: 600;
+      background: #111;
+      color: #fff;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .email-form__submit:hover {
+      background: #333;
+    }

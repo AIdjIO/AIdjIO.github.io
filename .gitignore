@@ -1,6 +1,6 @@
 # Ignore specific folders
 doc/
-encrypted
+encrypted/
 
 # Ignore a nested folder
 src/temp/
